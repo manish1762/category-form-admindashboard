@@ -16,7 +16,9 @@ import {
   ShoppingBag,
   SquareArrowUpRight,
   Users,
+  ChartBarStacked,
 } from "lucide-react";
+
 
 export interface NavSubItem {
   title: string;
@@ -63,6 +65,12 @@ export const sidebarItems: NavGroup[] = [
         url: "/dashboard/finance",
         icon: Banknote,
       },
+      {
+        title:"Category",
+        url:"/dashboard/category",
+        icon:ChartBarStacked,
+      },
+
       {
         title: "Analytics",
         url: "/dashboard/coming-soon",
